@@ -14,7 +14,7 @@ import java.util.function.Function;
 
 @Component
 public class JwtUtil {
-    private static final String jwtSingingKey = "your-secret-key-min-256-bits-long-for-hs512-algorithm-security";
+    private static final String jwtSingingKey = "your-secret-key-min-512-bits-long-for-hs512-algorithm-security-padding-1234567890";
     private static final Key key = Keys.hmacShaKeyFor(jwtSingingKey.getBytes());
 
     public String extractUserName(String token) {
